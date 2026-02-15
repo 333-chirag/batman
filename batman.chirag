@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+<body style="margin:0; min-height:100vh; display:flex; justify-content:center; align-items:center;
+    background:radial-gradient(circle at top, #1a1a1a, #000); font-family: 'Segoe UI', sans-serif; color:white;">
+<div style="
+        width:350px;
+        padding:25px;
+        border-radius:20px;
+        background:linear-gradient(145deg, #0a0a0a, #1f1f1f);
+        box-shadow:0 0 30px rgba(255,255,0,0.25);
+        text-align:center;
+        position:relative;
+      ">
+<img src="https://upload.wikimedia.org/wikipedia/en/1/17/Batman-BenAffleck.jpg" alt="Batman" style="
+            width:100%;
+            border-radius:15px;
+            box-shadow:0 0 20px rgba(255,255,0,0.4);
+            margin-bottom:20px;
+          ">
+
+        <!-- Batman Name -->
+        <h1 style="
+          margin:0;
+          font-size:36px;
+          letter-spacing:4px;
+          color:#ffcc00;
+          text-shadow:0 0 10px rgba(255,204,0,0.8);
+ ">
+            BATMAN
+        </h1>
+
+        <p style="
+          margin-top:10px;
+          font-size:14px;
+          color:#bfbfbf;
+          letter-spacing:1px;
+        ">
+            The Dark Knight
+        </p>
+
+        <!-- Divider -->
+        <div style="
+          width:60%;
+          height:2px;
+          background:#ffcc00;
+          margin:20px auto;
+          box-shadow:0 0 10px #ffcc00;
+        "></div>
+<p style="
+          font-size:13px;
+          color:#e0e0e0;
+          letter-spacing:1px;
+        ">
+            Produced by<br>
+            <span style="
+            font-size:16px;
+            color:#ffcc00;
+            font-weight:bold;
+            text-shadow:0 0 8px rgba(255,204,0,0.7);
+          ">
+<p style="
+          font-size:13px;
+          color:#e0e0e0;
+          letter-spacing:1px;
+        ">
+            Produced by<br>
+            <span style="
+            font-size:16px;
+            color:#ffcc00;
+            font-weight:bold;
+            text-shadow:0 0 8px rgba(255,204,0,0.7);
+          ">
+Chirag Bhardwaj
+            </span>
+        </p>
+
+    </div>
+
+
+</body>
+</html>
